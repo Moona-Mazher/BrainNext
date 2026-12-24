@@ -1,6 +1,6 @@
 # BrainNext
 
-Standalone **release candidate** for the BrainNext 3D MRI foundation encoder
+Standalone **release** for the BrainNext 3D MRI foundation encoder
 used in the B-RAPIDD downstream training code.
 
 Companion study repository:
