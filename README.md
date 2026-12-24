@@ -1,7 +1,7 @@
 # BrainNext
 
 Standalone **release candidate** for the BrainNext 3D MRI foundation encoder
-used in the recovered B-RAPIDD downstream training code.
+used in the B-RAPIDD downstream training code.
 
 Companion study repository:
 [B-RAPIDD-AI-Biomarkers](https://github.com/Moona-Mazher/B-RAPIDD-AI-Biomarkers).
@@ -21,7 +21,7 @@ normalisation, trilinear resizing to 128³ and centre cropping.
 
 Use the original working environment with PyTorch and the UxLSTM fork (which
 provides `nnunetv2.nets.vision_lstm`); stock nnU-Net alone is not sufficient.
-Do not replace the fork or upgrade PyTorch before the audit.
+Do not replace the fork or upgrade PyTorch.
 
 ```bash
 conda activate uxlstm
@@ -34,15 +34,6 @@ python tools/check_environment.py
 If dependencies are missing, install them in a separate environment or recover
 the original environment first; preserve the precise version of
 dynamic-network-architectures used during training. See NOTICE.md.
-
-## Verify and export pretrained weights
-
-The recovered classification and brain-age scripts reference
-`FOMO-MRI/check_points/models/UXlstmBot/versions/version_0/last.ckpt`.
-The recovered 475 MB checkpoint is identified by the SHA256 in the exporter.
-The candidate is **not** the separately recovered 742 MB FOMO60k checkpoint.
-The terminal evidence establishes a matching relative path, not yet proof of
-the historical file identity.
 
 From this repository root on the original machine:
 
