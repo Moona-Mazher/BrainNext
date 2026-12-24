@@ -115,17 +115,6 @@ and selects classification checkpoints by current validation accuracy or
 age checkpoints by validation MAE.Anatomical segmentation and longitudinal biomarker analysis remain in
 the companion repository.
 
-## Release checklist
-
-1. Recover exact UxLSTM dependency implementation; record versions and run.
-2. Verify the correct 475 MB checkpoint and produce a PASS report.
-3. Confirm upstream licence, owner permissions and FOMO weight redistribution.
-4. Confirm original SSL training objective and dataset details from original
-   training source/logs. The source archive did not include them.
-5. Review the GitHub source and Hugging Face model card; set the real repo ID.
-6. Publish only source files and the verified encoder artifact. Never publish
-   the raw recovery archive or full checkpoints containing training state.
-
 
 ## Pretrained Weights
 
