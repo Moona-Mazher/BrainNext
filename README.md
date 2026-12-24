@@ -109,15 +109,10 @@ brain-age MSE (500 epochs, LR 1e-6, gradient clipping 1). Add
 `--freeze-encoder` for a frozen backbone; the original recovered scripts
 fine-tuned the backbone.
 
-The cleaned training code intentionally computes current-epoch sample-weighted
+The training code intentionally computes current-epoch sample-weighted
 losses and subject-level metrics (mean modality probabilities/age predictions),
 and selects classification checkpoints by current validation accuracy or
-age checkpoints by validation MAE. It does not reproduce the legacy
-classification script's cumulative averaging across epochs. Original five-fold
-results and exact historical evaluation code remain unverified; this is a
-reusable adaptation, not a claim to reproduce the reported manuscript metrics.
-Keep externally generated splits, predictions, logs and fine-tuned weights
-private. Anatomical segmentation and longitudinal biomarker analysis remain in
+age checkpoints by validation MAE.Anatomical segmentation and longitudinal biomarker analysis remain in
 the companion repository.
 
 ## Release checklist
