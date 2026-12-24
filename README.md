@@ -122,7 +122,7 @@ the companion repository.
 
 ## Release checklist
 
-1. Recover exact UxLSTM dependency implementation; record versions and run audit.
+1. Recover exact UxLSTM dependency implementation; record versions and run.
 2. Verify the correct 475 MB checkpoint and produce a PASS report.
 3. Confirm upstream licence, owner permissions and FOMO weight redistribution.
 4. Confirm original SSL training objective and dataset details from original
