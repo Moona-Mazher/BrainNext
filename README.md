@@ -122,12 +122,22 @@ the companion repository.
 
 ## Related Research
 
-Beyond Visual Assessment: Accelerated MRI Preserves AI-Derived
-Neuroimaging Biomarkers for Dementia Diagnosis and Monitoring.
+**Beyond Visual Assessment: Accelerated MRI Preserves AI-Derived
+Neuroimaging Biomarkers for Dementia Diagnosis and Monitoring.**
+
+Companion study repository:
+[B-RAPIDD-AI-Biomarkers](https://github.com/Moona-Mazher/B-RAPIDD-AI-Biomarkers)
+
+## Citation
 
 If you use BrainNext or code from this repository, please cite:
 
-Mazher M, Qayyum A, Niederer SA, Alexander DC. BrainNext: A General-Purpose Self-Supervised Foundation Model for Brain MRI Analysis. arXiv preprint arXiv:2607.17782, 2026.
+Mazher M, Qayyum A, Niederer SA, Alexander DC.
+[BrainNext: A General-Purpose Self-Supervised Foundation Model for Brain MRI Analysis](https://arxiv.org/abs/2607.17782).
+arXiv:2607.17782, 2026.
+
+[Read Paper](https://arxiv.org/abs/2607.17782) |
+[Download PDF](https://arxiv.org/pdf/2607.17782)
 
 Companion study repository:
 https://github.com/Moona-Mazher/B-RAPIDD-AI-Biomarkers
