@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.nii
+*.nii.gz
+*.csv
+*.npz
+runs/
+hf_export/
